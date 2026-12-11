@@ -1,0 +1,3 @@
+# Ignore dataset and weight files under tools/
+tools/datasets/
+tools/w/
